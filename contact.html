@@ -65,14 +65,30 @@
 /* CONTACT ROBOT: larger, static and without glow effects */
 .contact-page-robot{background:linear-gradient(145deg,#0b4da8,#082b68 72%,#061d46)!important}
 .contact-page-robot:before,.contact-page-robot:after{display:none!important;content:none!important}
-.contact-page-robot img{width:100%!important;height:410px!important;object-fit:contain!important;animation:none!important;transform:none!important;filter:none!important;opacity:1!important}
+.contact-page-robot img{width:100%!important;height:410px!important;object-fit:contain!important;object-position:center!important;background:#fff!important;border-radius:12px!important;padding:8px!important;animation:none!important;transform:none!important;filter:none!important;opacity:1!important}
 @media(max-width:760px){
  .contact-page-robot{grid-template-columns:minmax(0,1fr) 175px!important;min-height:245px!important}
- .contact-page-robot img{width:175px!important;height:185px!important;animation:none!important;transform:none!important;filter:none!important;opacity:1!important}
+ .contact-page-robot img{width:175px!important;height:185px!important;object-fit:contain!important;background:#fff!important;border-radius:8px!important;padding:4px!important;animation:none!important;transform:none!important;filter:none!important;opacity:1!important}
 }
 @media(max-width:380px){
  .contact-page-robot{grid-template-columns:minmax(0,1fr) 150px!important}
- .contact-page-robot img{width:150px!important;height:165px!important}
+ .contact-page-robot img{width:150px!important;height:165px!important;object-fit:contain!important}
+}
+
+/* L’affiche devient l’image de couverture intégrale du panneau gauche */
+.contact-page-robot{position:relative!important;isolation:isolate!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;align-items:flex-start!important;min-height:660px!important;padding:42px!important;overflow:hidden!important;background:#071d3c!important}
+.contact-page-robot img{position:absolute!important;inset:0!important;z-index:-2!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center!important;padding:0!important;border-radius:0!important;background:transparent!important}
+.contact-page-robot:before{display:block!important;content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;width:auto!important;height:auto!important;left:0!important;top:0!important;transform:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:linear-gradient(180deg,rgba(4,20,48,.08) 15%,rgba(4,20,48,.18) 45%,rgba(4,20,48,.92) 100%)!important}
+.contact-page-robot:after{display:none!important;content:none!important}
+.contact-page-robot h1,.contact-page-robot p{position:relative!important;z-index:1!important;text-shadow:0 2px 14px rgba(0,0,0,.3)!important}
+.contact-page-robot h1{margin:0 0 12px!important}
+.contact-page-robot p{margin:0!important;max-width:380px!important;color:#fff!important}
+@media(max-width:760px){
+ .contact-page-robot{min-height:390px!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;align-items:flex-start!important;padding:26px 22px!important;grid-template-columns:none!important}
+ .contact-page-robot img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center 35%!important}
+ .contact-page-robot h1,.contact-page-robot p{grid-column:auto!important;grid-row:auto!important}
+ .contact-page-robot h1{font-size:25px!important}
+ .contact-page-robot p{font-size:11px!important;line-height:1.6!important}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact DUNIA | Formation et services numériques à Kinshasa","description":"Contactez DUNIA à Kinshasa pour une formation en numérique, un site web, une application, du design graphique, de l’IA ou un partenariat.","inLanguage":"fr-CD","mainEntity":{"@type":"Organization","name":"DUNIA","email":"duniaelearningcongo@gmail.com","telephone":"+243962104398"}}</script>
@@ -81,20 +97,35 @@
 <body class="contact-page">
 <header class="header"><nav class="nav container"><a class="brand" href="index.html" aria-label="DUNIA accueil"><span class="brand-mark"><img src="assets/images/dunia-logo-cropped.png" alt=""></span><span>DUNIA<small>APPRENDRE. CRÉER. ÉVOLUER.</small></span></a><a class="nav-cta" href="index.html">Retour au site <span>↗</span></a></nav></header>
 <main class="contact-page-main"><div class="contact-page-shell">
-<section class="contact-page-robot"><img src="assets/images/Robot souriant aux accents bleus.png" alt="Assistant robot DUNIA"><h1>Parlons de vos idées.</h1><p>Notre équipe est prête à vous accompagner. Expliquez-nous ce que vous souhaitez apprendre, créer ou développer.</p></section>
-<section class="contact-page-form"><a class="contact-page-back" href="index.html">← Retour à l'accueil</a><h2>Comment pouvons-nous vous aider ?</h2><p class="contact-page-intro">Remplissez les champs ci-dessous. Votre demande sera transmise à notre équipe.</p>
+<section class="contact-page-robot"><img src="assets/images/formation%20bientot/formation%20en%20IA.jpeg" alt="Affiche de la formation en intelligence artificielle"><h1>Rejoignez la formation.</h1><p>Complétez le formulaire pour manifester votre intérêt et demander votre inscription à cette session.</p></section>
+<section class="contact-page-form"><a class="contact-page-back" href="index.html">← Retour à l'accueil</a><h2>Comment pouvons-nous vous aider ?</h2><p class="contact-page-intro" id="contact-form-intro">Remplissez les champs ci-dessous. Votre demande sera transmise à notre équipe.</p>
 <form id="dunia-contact-form"><input type="hidden" name="_subject" value="Nouvelle demande depuis le site DUNIA"><input type="hidden" name="_template" value="table"><input type="hidden" name="Origine de la demande" id="contact-source"><input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact-honey" aria-hidden="true">
 <div class="contact-page-fields">
 <label>Nom complet<input name="Nom complet" type="text" placeholder="Votre nom" autocomplete="name" required></label>
 <label>Adresse e-mail<input name="E-mail" type="email" placeholder="vous@exemple.com" autocomplete="email" required></label>
 <label>Téléphone / WhatsApp<input name="Téléphone" type="tel" placeholder="+243 ..." autocomplete="tel" required></label>
-<label>Votre besoin<select name="Type de demande" required><option value="">Choisir un service</option><option>Formation</option><option>Création de site web / application</option><option>Design graphique / UI-UX</option><option>Intelligence artificielle / automatisation</option><option>Conseil et accompagnement</option><option>Partenariat / autre demande</option></select></label>
-<label class="contact-page-message">Décrivez votre demande<textarea name="Message" rows="4" placeholder="Parlez-nous de votre projet ou de votre besoin..." required></textarea></label>
+<label>Votre besoin<select name="Type de demande" id="contact-request-type" required><option value="">Choisir un service</option><option>Formation</option><option>Création de site web / application</option><option>Design graphique / UI-UX</option><option>Intelligence artificielle / automatisation</option><option>Conseil et accompagnement</option><option>Partenariat / autre demande</option></select></label>
+<label id="training-choice-field" hidden>Formation souhaitée<input name="Formation concernée" id="training-choice" type="text" readonly></label>
+<label class="contact-page-message">Votre motivation / vos attentes<textarea name="Message" id="contact-message" rows="4" placeholder="Parlez-nous de votre projet ou de votre besoin..." required></textarea></label>
 </div>
 <label class="contact-page-consent"><input type="checkbox" required><span>J'accepte que DUNIA utilise ces informations pour répondre à ma demande.</span></label>
 <button class="contact-page-submit" type="submit"><span>Envoyer ma demande</span><b>↗</b></button><p class="contact-page-status" id="dunia-contact-status" role="status" aria-live="polite"></p><small class="contact-page-privacy">Vos informations seront envoyées à duniaelearningcongo@gmail.com. Vous pouvez aussi nous joindre au <a href="tel:+243962104398">+243 962 104 398</a> ou sur <a href="https://wa.me/243962104398" target="_blank" rel="noopener">WhatsApp</a>.</small>
 </form></section></div></main>
 <script>
-(()=>{const form=document.getElementById('dunia-contact-form'),status=document.getElementById('dunia-contact-status');const source=new URLSearchParams(location.search).get('source');if(source)document.getElementById('contact-source').value=source;form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;const btn=form.querySelector('button[type=submit]');btn.disabled=true;status.textContent='Envoi de votre demande en cours…';status.className='contact-page-status pending';try{const res=await fetch('https://formsubmit.co/ajax/duniaelearningcongo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form).entries()))});const data=await res.json();if(!res.ok||data.success===false)throw new Error(data.message||'Envoi impossible');status.textContent='Merci ! Votre demande a été envoyée. Notre équipe vous recontactera.';status.className='contact-page-status success';form.reset()}catch(err){status.textContent='L’envoi a échoué. Réessayez ou écrivez à duniaelearningcongo@gmail.com.';status.className='contact-page-status error'}finally{btn.disabled=false}})})();
+(()=>{const form=document.getElementById('dunia-contact-form'),status=document.getElementById('dunia-contact-status'),params=new URLSearchParams(location.search),source=params.get('source'),formation=params.get('formation'),type=document.getElementById('contact-request-type'),trainingField=document.getElementById('training-choice-field'),trainingInput=document.getElementById('training-choice'),message=document.getElementById('contact-message'),intro=document.getElementById('contact-form-intro');if(source)document.getElementById('contact-source').value=source;if(formation){type.value='Formation';trainingField.hidden=false;trainingInput.value=formation;message.placeholder='Pourquoi souhaitez-vous participer à cette formation ? Qu’attendez-vous de cet apprentissage ?';intro.textContent='Vous souhaitez participer à cette formation ? Complétez les informations ci-dessous pour envoyer votre demande d’inscription à DUNIA.';document.querySelector('.contact-page-form h2').textContent='Demande d’inscription à une formation';form.querySelector('[name="_subject"]').value='Inscription — '+formation;}form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;const btn=form.querySelector('button[type=submit]');btn.disabled=true;status.textContent='Envoi de votre demande en cours…';status.className='contact-page-status pending';try{const res=await fetch('https://formsubmit.co/ajax/duniaelearningcongo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form).entries()))});const data=await res.json();if(!res.ok||data.success===false)throw new Error(data.message||'Envoi impossible');status.textContent='Merci ! Votre demande a été envoyée. Notre équipe vous recontactera.';status.className='contact-page-status success';form.reset()}catch(err){status.textContent='L’envoi a échoué. Réessayez ou écrivez à duniaelearningcongo@gmail.com.';status.className='contact-page-status error'}finally{btn.disabled=false}})})();
 </script>
-</body></html>
+
+<style>
+/* Barre de navigation fixe sur la page formulaire */
+body.contact-page .header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;z-index:1000!important;background:rgba(255,255,255,.96)!important;backdrop-filter:blur(14px)!important;box-shadow:0 4px 22px rgba(9,43,89,.08)!important}
+body.contact-page .contact-page-main{padding-top:124px!important}
+@media(max-width:760px){body.contact-page .contact-page-main{padding-top:96px!important}}
+</style>
+
+</body></html><style>
+/* Ajustement précis de l’affiche dans la couverture du formulaire */
+.contact-page-shell{align-items:stretch!important}
+.contact-page-robot{min-width:0!important;min-height:100%!important}
+.contact-page-robot img{object-fit:cover!important;object-position:center center!important;width:100%!important;height:100%!important}
+@media(max-width:760px){.contact-page-robot{min-height:390px!important}.contact-page-robot img{object-position:center center!important}}
+</style>

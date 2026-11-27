@@ -932,3 +932,69 @@ a.button{min-width:190px!important}
   .dunia-stats strong{font-size:clamp(22px,7vw,30px)!important;white-space:nowrap!important}
   .dunia-stats span{font-size:clamp(6px,1.7vw,7px)!important;line-height:1.35!important;letter-spacing:.025em!important;overflow-wrap:anywhere!important}
 }
+
+/* Affiche de la formation IA : couverture cliquable vers l'image complète */
+.training-grid .training-ai-visual{position:relative;overflow:hidden;cursor:zoom-in}
+.training-grid .training-poster-link{display:block;width:100%;height:100%;min-height:inherit;cursor:zoom-in}
+.training-grid .training-poster-link img{display:block;width:100%;height:100%;min-height:inherit;object-fit:cover;object-position:center;transition:transform .25s ease}
+.training-grid .training-poster-link:hover img{transform:scale(1.025)}
+.training-grid .training-ai-visual .training-index,
+.training-grid .training-ai-visual .training-status{z-index:2;pointer-events:none}
+/* Conserver l'affiche entière et lisible dans la couverture */
+.training-grid .training-ai-visual{background:#f2f5fa!important}
+.training-grid .training-ai-visual:after{display:none!important}
+.training-grid .training-poster-link img{object-fit:contain!important;object-position:center!important}
+
+/* Affiche formation : elle remplit la zone visuelle de la carte */
+.training-grid .training-ai-visual{height:300px!important;min-height:300px!important;padding:0!important;background:#092b59!important}
+.training-grid .training-poster-link{height:100%!important;min-height:100%!important;width:100%!important}
+.training-grid .training-poster-link img{height:100%!important;width:100%!important;min-height:100%!important;object-fit:cover!important;object-position:center 38%!important}
+.training-grid .training-ai-visual:after{display:none!important}
+@media(max-width:600px){
+ .training-grid .training-card{display:flex!important;flex-direction:column!important}
+ .training-grid .training-ai-visual{height:clamp(300px,105vw,390px)!important;min-height:clamp(300px,105vw,390px)!important}
+ .training-grid .training-poster-link{height:100%!important;min-height:100%!important}
+}
+
+/* Visionneuse plein écran avec fermeture accessible */
+.training-poster-modal[hidden]{display:none!important}
+.training-poster-modal{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:28px;background:rgba(3,12,29,.94);backdrop-filter:blur(8px)}
+.training-poster-full{display:block;max-width:min(92vw,900px);max-height:90vh;width:auto;height:auto;object-fit:contain;box-shadow:0 20px 70px rgba(0,0,0,.45)}
+.training-poster-close{position:absolute;top:18px;right:22px;width:48px;height:48px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:#fff;color:#092b59;font-size:34px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.training-poster-close:hover{background:#eaf3ff}
+body.poster-modal-open{overflow:hidden}
+@media(max-width:600px){.training-poster-modal{padding:16px}.training-poster-full{max-width:96vw;max-height:86vh}.training-poster-close{top:12px;right:12px;width:42px;height:42px}}
+
+
+/* Carrousel horizontal des prochaines formations */
+.training-carousel{position:relative;display:flex;align-items:center;gap:14px;min-width:0}
+.training-carousel-track{display:flex!important;flex:1 1 auto!important;min-width:0!important;gap:18px!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory!important;scroll-behavior:smooth!important;scrollbar-width:none!important;padding:3px 2px 14px!important}
+.training-carousel-track::-webkit-scrollbar{display:none!important}
+.training-carousel-track .training-card{flex:0 0 clamp(280px,32%,390px)!important;width:clamp(280px,32%,390px)!important;scroll-snap-align:start!important}
+.training-carousel-arrow{flex:0 0 40px;width:40px;height:40px;display:grid;place-items:center;border:1px solid #d8e4f3;border-radius:50%;background:#fff;color:#0756c9;font-size:25px;line-height:1;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.training-carousel-arrow:hover:not(:disabled){background:#0756c9;color:#fff;border-color:#0756c9}
+.training-carousel-arrow:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:700px){.training-carousel{gap:8px}.training-carousel-arrow{flex-basis:32px;width:32px;height:32px;font-size:21px}.training-carousel-track{gap:12px!important}.training-carousel-track .training-card{flex-basis:min(78vw,340px)!important;width:min(78vw,340px)!important}}
+@media(max-width:420px){.training-carousel{gap:5px}.training-carousel-arrow{flex-basis:28px;width:28px;height:28px;font-size:19px}.training-carousel-track .training-card{flex-basis:min(76vw,310px)!important;width:min(76vw,310px)!important}}
+
+/* Carrousel formations : cartes plus larges, marges latérales réduites */
+#formations-a-venir .container{width:calc(100% - 28px)!important;max-width:1440px!important}
+#formations-a-venir .training-carousel{gap:8px!important}
+#formations-a-venir .training-carousel-track{gap:14px!important;padding-left:2px!important;padding-right:2px!important}
+#formations-a-venir .training-carousel-track .training-card{flex:0 0 calc((100% - 28px)/3)!important;width:calc((100% - 28px)/3)!important}
+@media(max-width:900px){#formations-a-venir .training-carousel-track .training-card{flex-basis:calc((100% - 14px)/2)!important;width:calc((100% - 14px)/2)!important}}
+@media(max-width:600px){#formations-a-venir .container{width:calc(100% - 12px)!important}#formations-a-venir .training-carousel{gap:4px!important}#formations-a-venir .training-carousel-track{gap:8px!important}#formations-a-venir .training-carousel-track .training-card{flex-basis:calc(100% - 8px)!important;width:calc(100% - 8px)!important}}
+
+/* Mobile : cartes du carrousel bord à bord, flèches superposées */
+@media(max-width:600px){
+ #formations-a-venir .container{width:100%!important;max-width:none!important;padding-left:0!important;padding-right:0!important}
+ #formations-a-venir .upcoming-heading,
+ #formations-a-venir .training-filters,
+ #formations-a-venir .training-empty{margin-left:14px!important;margin-right:14px!important}
+ #formations-a-venir .training-carousel{display:block!important;width:100%!important;}
+ #formations-a-venir .training-carousel-track{width:100%!important;box-sizing:border-box!important;padding:3px 0 14px!important;gap:0!important;}
+ #formations-a-venir .training-carousel-track .training-card{flex:0 0 100%!important;width:100%!important;max-width:none!important;margin:0!important;border-left:0!important;border-right:0!important;border-radius:0!important;}
+ #formations-a-venir .training-carousel-arrow{position:absolute!important;z-index:5!important;top:145px!important;width:30px!important;height:30px!important;opacity:.9!important;background:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.12)!important}
+ #formations-a-venir .training-carousel-prev{left:5px!important}
+ #formations-a-venir .training-carousel-next{right:5px!important}
+}

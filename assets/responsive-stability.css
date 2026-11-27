@@ -46,3 +46,10 @@ table{max-width:100%;border-collapse:collapse}
  .footer-bottom,.footer-bottom>div{flex-wrap:wrap;gap:12px}
  .cookie-banner{width:auto;max-width:calc(100% - 24px)}
 }
+
+/* Nettoyage éditorial global : supprimer les petits surtitres et leurs traits décoratifs */
+.eyebrow,
+.eyebrow-line{display:none!important}
+
+/* Masquer également le surtitre « Nos expertises » */
+.ecosystem-kicker{display:none!important}

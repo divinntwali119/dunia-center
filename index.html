@@ -233,10 +233,12 @@
           <button class="training-filter" type="button" data-filter="encours" aria-pressed="false">En cours <span>00</span></button>
         </div>
         <div class="training-results" aria-live="polite">
-          <div class="training-grid">
+          <div class="training-carousel">
+            <button class="training-carousel-arrow training-carousel-prev" type="button" aria-label="Formation précédente">‹</button>
+            <div class="training-grid training-carousel-track">
             <article class="training-card training-featured" data-status="bientot">
-              <div class="training-visual training-ai-visual"><img src="assets/images/formations/formation-ia-pexels.jpg" alt="Étudiants africains en atelier informatique et apprentissage numérique" loading="lazy"><span class="training-index">FORMATION · 01</span><span class="training-status">BIENTÔT</span></div>
-              <div class="training-info"><span class="training-category">INTELLIGENCE ARTIFICIELLE</span><h3>Formation en intelligence artificielle</h3><p class="training-description">Découvrez les fondamentaux de l’IA et apprenez à utiliser des outils intelligents pour vos études, votre travail et vos projets.</p><p class="training-date">03 — 06 DÉCEMBRE 2026</p><p class="training-place">Université de Kinshasa (UNIKIN) · De 15h à 18h</p><a class="training-apply" href="#contact">Postuler <span aria-hidden="true">↗</span></a></div>
+              <div class="training-visual training-ai-visual"><a class="training-poster-link" href="assets/images/formation%20bientot/formation%20en%20IA.jpeg" aria-label="Agrandir l’affiche de la formation en intelligence artificielle"><img src="assets/images/formation%20bientot/formation%20en%20IA.jpeg" alt="Affiche de la formation en intelligence artificielle" loading="lazy"></a><span class="training-index">FORMATION · 01</span><span class="training-status">BIENTÔT</span></div>
+              <div class="training-info"><span class="training-category">INTELLIGENCE ARTIFICIELLE</span><h3>Formation en intelligence artificielle</h3><p class="training-description">Découvrez les fondamentaux de l’IA et apprenez à utiliser des outils intelligents pour vos études, votre travail et vos projets.</p><p class="training-date">03 — 06 DÉCEMBRE 2026</p><p class="training-place">Université de Kinshasa (UNIKIN) · De 15h à 18h</p><a class="training-apply" href="contact.html?formation=Formation%20en%20intelligence%20artificielle&amp;source=Carte%20des%20formations">Postuler <span aria-hidden="true">↗</span></a></div>
             </article>
             <article class="training-card training-pending" data-status="2027">
               <div class="training-skeleton"><span class="training-index">FORMATION · 02</span><i></i><i></i><i></i><span class="training-status">PROGRAMME EN PRÉPARATION</span></div>
@@ -246,6 +248,8 @@
               <div class="training-skeleton"><span class="training-index">FORMATION · 03</span><i></i><i></i><i></i><span class="training-status">PROGRAMME EN PRÉPARATION</span></div>
               <div class="training-info"><span class="training-category">DÉVELOPPEMENT</span><h3>Formation en développement web</h3><p class="training-date">PRÉVUE EN 2027</p></div>
             </article>
+            </div>
+            <button class="training-carousel-arrow training-carousel-next" type="button" aria-label="Formation suivante">›</button>
           </div>
           <p class="training-empty" hidden>Aucune formation n’est actuellement en cours. Les prochaines sessions seront annoncées ici.</p>
         </div>

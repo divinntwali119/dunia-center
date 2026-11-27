@@ -148,12 +148,26 @@ document.querySelectorAll('.impact-cover-carousel').forEach((carousel)=>{
  const buttons=[...section.querySelectorAll('.training-filter')];
  const cards=[...section.querySelectorAll('.training-card[data-status]')];
  const empty=section.querySelector('.training-empty');
+ const track=section.querySelector('.training-carousel-track');
+ const prev=section.querySelector('.training-carousel-prev');
+ const next=section.querySelector('.training-carousel-next');
+ const scrollOne=direction=>{
+   const card=track?.querySelector('.training-card:not([hidden])');
+   if(!track||!card)return;
+   const gap=parseFloat(getComputedStyle(track).columnGap)||16;
+   track.scrollBy({left:direction*(card.getBoundingClientRect().width+gap),behavior:'smooth'});
+ };
+ prev?.addEventListener('click',()=>scrollOne(-1));
+ next?.addEventListener('click',()=>scrollOne(1));
  buttons.forEach(button=>button.addEventListener('click',()=>{
    const filter=button.dataset.filter;
    buttons.forEach(item=>{const active=item===button;item.classList.toggle('is-active',active);item.setAttribute('aria-pressed',String(active));});
    let visible=0;
    cards.forEach(card=>{const show=filter==='tous'||card.dataset.status===filter;card.hidden=!show;if(show)visible++;});
    if(empty)empty.hidden=visible!==0;
+   if(track)track.scrollTo({left:0,behavior:'smooth'});
+   if(prev)prev.disabled=filter==='encours';
+   if(next)next.disabled=filter==='encours';
  }));
 })();
 
@@ -182,4 +196,25 @@ document.querySelectorAll('.impact-cover-carousel').forEach((carousel)=>{
  track.addEventListener('scroll',()=>{window.requestAnimationFrame(update)},{passive:true});
  window.addEventListener('resize',update);
  update();
+})();
+
+
+// Visionneuse de l’affiche de formation avec bouton de fermeture.
+(()=>{
+ const link=document.querySelector('.training-poster-link');
+ if(!link)return;
+ const modal=document.createElement('div');
+ modal.className='training-poster-modal';
+ modal.setAttribute('role','dialog');
+ modal.setAttribute('aria-modal','true');
+ modal.setAttribute('aria-label','Affiche de la formation en intelligence artificielle');
+ modal.hidden=true;
+ modal.innerHTML='<button class="training-poster-close" type="button" aria-label="Fermer l’affiche">×</button><img class="training-poster-full" alt="Affiche complète de la formation en intelligence artificielle">';
+ document.body.appendChild(modal);
+ const image=modal.querySelector('img');
+ const close=()=>{modal.hidden=true;document.body.classList.remove('poster-modal-open');link.focus();};
+ link.addEventListener('click',event=>{event.preventDefault();image.src=link.href;modal.hidden=false;document.body.classList.add('poster-modal-open');modal.querySelector('button').focus();});
+ modal.querySelector('button').addEventListener('click',close);
+ modal.addEventListener('click',event=>{if(event.target===modal)close();});
+ document.addEventListener('keydown',event=>{if(!modal.hidden&&event.key==='Escape')close();});
 })();
