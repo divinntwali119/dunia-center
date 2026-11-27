@@ -1,0 +1,101 @@
+[Reading 97 lines from start (total: 97 lines, 0 remaining)]
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DUNIA — Formation, technologie, intelligence artificielle, création et accompagnement numérique. Apprendre. Créer. Évoluer.">
+  <meta name="theme-color" content="#0756d8">
+  <title>DUNIA — Apprendre. Créer. Évoluer.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> L'avenir se construit avec les compétences numériques. <a href="#contact">Construisons-le ensemble <span>↗</span></a></div>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="DUNIA accueil"><span class="brand-mark">D</span><span>DUNIA<small>APPRENDRE. CRÉER. ÉVOLUER.</small></span></a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i></button>
+      <div class="nav-links">
+        <a href="#apropos">À propos</a><a href="#expertises">Nos expertises</a><a href="#methode">Notre méthode</a><a href="#communaute">Communauté</a>
+        <a class="nav-cta" href="#contact">Parlons de votre projet <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="container hero-content">
+        <div class="eyebrow light"><span class="eyebrow-line"></span> L'ÉCOSYSTÈME NUMÉRIQUE QUI VOUS FAIT AVANCER</div>
+        <h1>Vos idées méritent<br>de devenir <em>réalité.</em></h1>
+        <p class="hero-copy">Nous formons les talents, concevons des solutions digitales et accompagnons celles et ceux qui veulent créer les opportunités de demain.</p>
+        <div class="hero-actions"><a class="button button-white" href="#expertises">Découvrir DUNIA <span>↘</span></a><a class="text-link light-link" href="#contact"><span class="play">▶</span> Démarrer un projet</a></div>
+        <div class="hero-bottom"><div class="hero-note"><b>01 / 03</b><span>APPRENDRE · CRÉER · ÉVOLUER</span></div><div class="scroll-cue"><span></span> DÉFILER POUR EXPLORER</div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+        <div class="art-card card-code"><span class="mini-label">DUNIA DIGITAL</span><div class="code-lines"><i></i><i></i><i></i><i></i></div><b>Build what's next.</b></div>
+        <div class="art-card card-ai"><span class="ai-spark">✳</span><span>AI<br><small>POWERED</small></span></div>
+        <div class="art-card card-idea"><span>✦</span><b>Une idée.<br>Un impact.</b></div>
+        <div class="art-dot dot-a"></div><div class="art-dot dot-b"></div>
+      </div>
+    </section>
+
+    <section class="intro section" id="apropos">
+      <div class="container intro-layout">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> QUI SOMMES-NOUS ?</div><h2>La technologie<br>au service de <em>vos ambitions.</em></h2></div>
+        <div class="intro-text"><p class="lead">DUNIA est une structure spécialisée dans la formation, la création et l'accompagnement dans le domaine du numérique.</p><p>Nous aidons les jeunes, les étudiants, les professionnels, les entreprises et les porteurs de projets à mieux comprendre les outils numériques, développer des compétences pratiques et transformer leurs idées en projets concrets.</p><a class="arrow-link" href="#methode">Découvrir notre approche <span>↗</span></a></div>
+      </div>
+      <div class="container value-strip"><div><b>01</b><span>APPRENDRE</span></div><div><b>02</b><span>CRÉER</span></div><div><b>03</b><span>ÉVOLUER</span></div><p>Une compétence peut devenir une opportunité.</p></div>
+    </section>
+
+    <section class="expertise section section-soft" id="expertises">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CE QUE NOUS FAISONS</div><h2>Un écosystème.<br><em>Plusieurs possibilités.</em></h2></div><p>De la première idée à la solution finalisée, DUNIA rassemble les compétences qui vous permettent d'avancer.</p></div>
+        <div class="expertise-grid">
+          <article class="expertise-card academy"><div class="card-top"><span class="card-number">01 / FORMATION</span><span class="card-icon">↗</span></div><div class="big-icon">✳</div><h3>DUNIA Academy</h3><p>Développez des compétences concrètes grâce à des formations pratiques, accessibles et orientées vers les projets.</p><div class="tag-list"><span>Design graphique</span><span>Développement web</span><span>Programmation</span><span>UI/UX</span><span>Intelligence artificielle</span></div><a href="#contact" class="card-link">Découvrir les formations <b>↗</b></a></article>
+          <article class="expertise-card digital"><div class="card-top"><span class="card-number">02 / TECHNOLOGIE</span><span class="card-icon">↗</span></div><div class="big-icon">⌘</div><h3>DUNIA Digital</h3><p>Nous imaginons et développons des produits et services numériques adaptés aux besoins réels.</p><div class="tag-list"><span>Sites web</span><span>Applications</span><span>E-commerce</span><span>UI/UX Design</span><span>Identité visuelle</span></div><a href="#contact" class="card-link">Créer une solution <b>↗</b></a></article>
+          <article class="expertise-card ai"><div class="card-top"><span class="card-number">03 / INTELLIGENCE ARTIFICIELLE</span><span class="card-icon">↗</span></div><div class="big-icon">✧</div><h3>DUNIA AI</h3><p>Comprenez et utilisez l'intelligence artificielle de façon responsable, créative et productive.</p><div class="tag-list"><span>Formation IA</span><span>Automatisation</span><span>Intégration IA</span><span>Solutions intelligentes</span></div><a href="#contact" class="card-link">Explorer l'IA <b>↗</b></a></article>
+          <article class="expertise-card consulting"><div class="card-top"><span class="card-number">04 / ACCOMPAGNEMENT</span><span class="card-icon">↗</span></div><div class="big-icon">◎</div><h3>DUNIA Consulting</h3><p>Faites les bons choix technologiques et faites évoluer vos activités avec un accompagnement adapté.</p><div class="tag-list"><span>Stratégie numérique</span><span>Conseil</span><span>Digitalisation</span><span>Gestion de projets</span></div><a href="#contact" class="card-link">Être accompagné <b>↗</b></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto section">
+      <div class="container manifesto-layout"><div class="manifesto-label"><span class="eyebrow light"><span class="eyebrow-line"></span> NOTRE CONVICTION</span><span class="manifesto-index">D / 2026</span></div><div><h2>Ne vous contentez pas<br>d'utiliser la technologie.<br><em>Apprenez à créer avec elle.</em></h2><p>Chez DUNIA, une compétence doit vous permettre de faire quelque chose de concret. Nous vous aidons à passer de la connaissance à l'action.</p><a class="button button-white" href="#contact">Faisons avancer vos idées <span>↗</span></a></div></div>
+      <div class="manifesto-shape" aria-hidden="true">D</div>
+    </section>
+
+    <section class="method section" id="methode">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> COMMENT NOUS AVANÇONS</div><h2>De l'idée à <em>l'impact.</em></h2></div><p>Une démarche progressive, centrée sur la pratique et la réalisation de projets concrets.</p></div>
+        <div class="steps">
+          <div class="step"><span>01</span><div class="step-icon">⌕</div><h3>Découvrir</h3><p>Comprendre le domaine et découvrir les outils.</p></div>
+          <div class="step"><span>02</span><div class="step-icon">◉</div><h3>Apprendre</h3><p>Acquérir les connaissances nécessaires.</p></div>
+          <div class="step"><span>03</span><div class="step-icon">⌘</div><h3>Pratiquer</h3><p>Réaliser des exercices et expérimenter.</p></div>
+          <div class="step"><span>04</span><div class="step-icon">✳</div><h3>Créer</h3><p>Construire un projet concret.</p></div>
+          <div class="step"><span>05</span><div class="step-icon">↗</div><h3>Valoriser</h3><p>Présenter, publier et valoriser son travail.</p></div>
+          <div class="step"><span>06</span><div class="step-icon">∞</div><h3>Évoluer</h3><p>Continuer à apprendre et développer ses compétences.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience section section-soft" id="communaute">
+      <div class="container audience-layout"><div><div class="eyebrow"><span class="eyebrow-line"></span> POUR QUI ?</div><h2>Votre parcours<br>commence <em>ici.</em></h2><p class="audience-copy">Que vous soyez au début de votre apprentissage ou prêt à faire évoluer votre organisation, DUNIA vous accompagne.</p><a class="arrow-link" href="#contact">Parlons de vos objectifs <span>↗</span></a></div>
+        <div class="audience-list"><div><span>01</span><b>Étudiants & jeunes</b><small>Développer des compétences et construire son avenir.</small><i>↗</i></div><div><span>02</span><b>Professionnels</b><small>Renforcer son expertise et s'adapter aux évolutions.</small><i>↗</i></div><div><span>03</span><b>Entrepreneurs & porteurs de projets</b><small>Transformer une idée en projet concret.</small><i>↗</i></div><div><span>04</span><b>Entreprises & institutions</b><small>Accélérer leur transformation numérique.</small><i>↗</i></div></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact"><div class="container contact-box"><div><div class="eyebrow light"><span class="eyebrow-line"></span> ET SI ON COMMENÇAIT ?</div><h2>Vous avez une idée ?<br><em>Construisons-la.</em></h2><p>Parlez-nous de votre besoin, de votre formation ou de votre projet numérique.</p></div><div class="contact-actions"><a class="button button-white" href="https://wa.me/" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp <span>↗</span></a><a class="contact-mail" href="mailto:contact@dunia.tech">contact@dunia.tech</a><small>Kinshasa, République démocratique du Congo</small></div><div class="contact-decoration">DUNIA<br><span>MAKE IT REAL.</span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">D</span><span>DUNIA<small>APPRENDRE. CRÉER. ÉVOLUER.</small></span></a><p>Formation · Technologie · Intelligence artificielle<br>Création · Accompagnement</p><a class="back-top" href="#top">RETOUR EN HAUT ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> DUNIA. Tous droits réservés.</span><span>Conçu pour apprendre, créer et évoluer.</span></div></footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+[executed on device: PcDivin (f29d3da6-7519-46e3-91c1-a6a8323bd3a4)]

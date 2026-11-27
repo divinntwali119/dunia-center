@@ -1,0 +1,11 @@
+
+/* Official DUNIA identity: use the supplied transparent logo asset */
+.brand-mark{width:42px!important;height:42px!important;padding:2px!important;background:transparent!important;border:0!important;box-shadow:none!important;display:grid!important;place-items:center!important;overflow:visible!important}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.brand>span:last-child{color:#111d39}
+.brand small{color:#315fd0}
+:root{--dunia-blue:#205bd7;--blue:#205bd7}
+.button-blue,.nav-cta{background:#205bd7}
+a:hover,.arrow-link:hover,.card-link:hover{color:#205bd7}
+.tag-list span{color:#234b9a;background:#eef3ff!important;border-color:#dce6ff!important}
+.expertise-card .big-icon,.news-icon{color:#205bd7;background:#edf2ff}

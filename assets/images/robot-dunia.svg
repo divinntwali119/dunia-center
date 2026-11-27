@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" fill="none">
+<defs>
+ <linearGradient id="shell" x1="170" y1="100" x2="470" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".48" stop-color="#dce8f7"/><stop offset="1" stop-color="#8ea8c8"/></linearGradient>
+ <linearGradient id="edge" x1="170" y1="130" x2="470" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#8eb6e7"/></linearGradient>
+ <linearGradient id="glass" x1="210" y1="160" x2="430" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#16365f"/><stop offset=".55" stop-color="#071a35"/><stop offset="1" stop-color="#254b78"/></linearGradient>
+ <linearGradient id="blue" x1="240" y1="360" x2="420" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#70c4ff"/><stop offset="1" stop-color="#1769df"/></linearGradient>
+ <filter id="shadow" x="30" y="30" width="580" height="710" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<ellipse cx="320" cy="692" rx="174" ry="24" fill="#5daaff" opacity=".18" filter="url(#shadow)"/>
+<!-- antenna -->
+<path d="M320 76V121" stroke="url(#edge)" stroke-width="18" stroke-linecap="round"/><circle cx="320" cy="61" r="19" fill="#dff3ff" stroke="#fff" stroke-width="8"/><circle cx="320" cy="61" r="7" fill="#4db5ff"/>
+<!-- head -->
+<path d="M174 184C174 132 216 90 268 90H372C424 90 466 132 466 184V287C466 339 424 381 372 381H268C216 381 174 339 174 287V184Z" fill="url(#shell)" stroke="url(#edge)" stroke-width="9"/>
+<path d="M195 190C195 151 227 119 266 119H374C413 119 445 151 445 190V278C445 317 413 349 374 349H266C227 349 195 317 195 278V190Z" fill="url(#glass)" stroke="#fff" stroke-opacity=".8" stroke-width="5"/>
+<path d="M222 153C256 129 302 127 337 133" stroke="#fff" stroke-opacity=".22" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="265" cy="233" rx="19" ry="25" fill="#8bd7ff"/><ellipse cx="375" cy="233" rx="19" ry="25" fill="#8bd7ff"/><circle cx="265" cy="233" r="8" fill="#fff"/><circle cx="375" cy="233" r="8" fill="#fff"/>
+<path d="M282 291C303 310 337 310 358 291" stroke="#7dcfff" stroke-width="8" stroke-linecap="round"/>
+<path d="M174 204H151M466 204H489" stroke="#dcecff" stroke-width="12" stroke-linecap="round"/><rect x="133" y="180" width="30" height="68" rx="15" fill="url(#shell)" stroke="#fff" stroke-width="5"/><rect x="477" y="180" width="30" height="68" rx="15" fill="url(#shell)" stroke="#fff" stroke-width="5"/>
+<!-- neck and torso -->
+<path d="M284 377V414H356V377" fill="url(#shell)" stroke="#fff" stroke-width="8"/>
+<path d="M213 420C213 397 232 379 255 379H385C408 379 427 397 427 420V586C427 616 403 640 373 640H267C237 640 213 616 213 586V420Z" fill="url(#shell)" stroke="url(#edge)" stroke-width="9"/>
+<path d="M238 428C238 413 250 401 265 401H375C390 401 402 413 402 428V569C402 584 390 596 375 596H265C250 596 238 584 238 569V428Z" fill="#f5f9ff" stroke="#b8cce5" stroke-width="4"/>
+<path d="M274 442H366C380 442 391 453 391 467V525C391 539 380 550 366 550H274C260 550 249 539 249 525V467C249 453 260 442 274 442Z" fill="url(#glass)"/>
+<path d="M280 469H360M280 488H342M280 507H352" stroke="#74c9ff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<circle cx="320" cy="578" r="12" fill="url(#blue)"/><circle cx="320" cy="578" r="4" fill="#fff"/>
+<!-- arms -->
+<path d="M215 431L165 472L148 565" stroke="url(#shell)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><path d="M425 431L475 472L492 565" stroke="url(#shell)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="148" cy="572" r="25" fill="url(#shell)" stroke="#fff" stroke-width="7"/><circle cx="492" cy="572" r="25" fill="url(#shell)" stroke="#fff" stroke-width="7"/>
+<!-- legs -->
+<path d="M275 634L264 687M365 634L376 687" stroke="url(#shell)" stroke-width="39" stroke-linecap="round"/><path d="M237 696H283M357 696H403" stroke="#dce8f7" stroke-width="28" stroke-linecap="round"/>
+<!-- blue accent -->
+<path d="M213 420C247 397 393 397 427 420" stroke="#72bfff" stroke-width="5" opacity=".8"/>
+</svg>

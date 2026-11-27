@@ -1,0 +1,38 @@
+
+/* DUNIA / premium card system — inspired by Apple's restrained geometry */
+:root{--card-radius:26px;--card-inner-radius:19px;--hairline:rgba(17,43,82,.10);--ink:#101d32;--muted-apple:#66758b;--surface:#fff;--surface-soft:#f4f7fb}
+.expertise-card,.platform-card,.project-card,.news-card,.community-panel,.method-carousel,.method-visual,.audience-list>div{
+ border:1px solid var(--hairline)!important;border-radius:var(--card-radius)!important;overflow:hidden;
+ box-shadow:0 2px 8px rgba(18,43,78,.025);transition:transform .38s cubic-bezier(.2,.7,.2,1),box-shadow .38s,border-color .38s;
+}
+.expertise-card,.news-card{background:linear-gradient(155deg,#fff 0%,#f8faff 100%)!important;padding:30px!important}
+.expertise-card:hover,.platform-card:hover,.project-card:hover,.news-card:hover,.audience-list>div:hover{
+ transform:translateY(-6px);border-color:rgba(7,86,216,.25)!important;box-shadow:0 18px 48px rgba(17,48,91,.10)
+}
+.expertise-card .card-icon,.news-icon{border-radius:15px!important}
+.expertise-card .big-icon{width:66px;height:66px;border-radius:20px;background:#edf4ff;display:grid;place-items:center;color:#0756d8}
+.expertise-card h3,.platform-info h3,.project-copy h3,.news-card h3{letter-spacing:-.045em}
+.tag-list span{border-radius:999px!important;background:#edf3fb!important;border:1px solid #e1e9f4;padding:8px 12px!important}
+.platform-card,.project-card{background:#fff!important}
+.platform-visual,.project-art{border-radius:var(--card-inner-radius) var(--card-inner-radius) 0 0;overflow:hidden}
+.platform-info{padding:25px 27px 29px!important}
+.project-copy{padding:23px 25px 27px!important}
+.platform-info .arrow-link,.news-card>a,.card-link{font-weight:700}
+.news-card{border-radius:22px!important}
+.news-icon{width:48px;height:48px;background:#edf4ff!important}
+.audience-list>div{border-radius:18px!important;background:#fff;padding:19px 22px!important;margin-bottom:10px}
+.community-panel{border-radius:30px!important}
+.method-visual,.method-carousel{border-radius:28px!important}
+.carousel-buttons button{border-radius:50%!important;width:44px;height:44px;background:#fff;border:1px solid #d8e1ec;box-shadow:0 2px 8px #142d4c0a}
+.button,.nav-cta{border-radius:999px!important}
+.card-link,.arrow-link{transition:color .2s}
+.platform-card .platform-visual img,.project-card .project-art img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.platform-card:hover .platform-visual img,.project-card:hover .project-art img{transform:scale(1.045)}
+/* Transparent vector robots: no photographic background or rectangular mask */
+.hero-robot-wrap{width:min(43vw,590px);right:7%;mask-image:none;opacity:1}
+.hero-robot{object-fit:contain;opacity:.42;filter:drop-shadow(0 20px 42px #70baff35);mix-blend-mode:screen}
+.manifesto-robot-stage{max-width:520px;margin-inline:auto}
+.manifesto-robot-stage:before,.manifesto-robot-stage:after{z-index:0}
+.manifesto-robot{object-fit:contain;opacity:.96;filter:drop-shadow(0 18px 35px #6abaff35)}
+@media(max-width:680px){.hero-robot-wrap{width:88vw;right:-16%;mask-image:none}.expertise-card,.news-card{padding:24px!important}.platform-info{padding:21px!important}.project-copy{padding:20px!important}}
+@media(prefers-reduced-motion:reduce){.expertise-card,.platform-card,.project-card,.news-card,.audience-list>div{transition:none}}

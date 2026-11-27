@@ -1,0 +1,33 @@
+# DUNIA
+
+> DUNIA est une initiative technologique et éducative basée à Kinshasa, en République démocratique du Congo. Sa mission est de rendre le numérique plus accessible par la formation, la création de solutions digitales et l’innovation.
+
+## Présentation
+- Création : 10 juillet 2026.
+- Présence : Kinshasa et en ligne ; DUNIA ne dispose pas encore de siège physique.
+- Contact : duniaelearningcongo@gmail.com ; +243 962 104 398.
+- Facebook : https://www.facebook.com/profile.php?id=61592556733317
+
+## Domaines
+- Formation numérique : design graphique, développement web, programmation, UI/UX et intelligence artificielle.
+- Création digitale : sites web, applications et identité visuelle.
+- Innovation : intelligence artificielle, automatisation et accompagnement technologique.
+
+## Pages principales
+- [Accueil](index.html): présentation, histoire, mission, vision, valeurs, expertises, réalisations, partenaires et formations.
+- [Contact](contact.html): demande de renseignements et de services.
+- [Poso ya Bokeli Graphique 1](poso-ya-bokeli-graphique-1.html): retour sur une formation en design graphique et Photoshop.
+- [BIFAC Pharmacie](bifac-pharmacie.html): présentation d’une application de bibliothèque numérique réalisée avec la Faculté des Sciences Pharmaceutiques de l’UNIKIN.
+- [WE CAN ACADEMIA](we-can-ademia.html): présentation du partenaire formation.
+- [LE PACTOLE](lepactole.html): présentation du partenaire de l’écosystème digital.
+
+## Informations complémentaires
+- [Mentions légales](mentions-legales.html)
+- [Conditions générales](conditions-generales.html)
+- [Confidentialité](confidentialite.html)
+- [Cookies](cookies.html)
+- [Accessibilité](accessibilite.html)
+- [Plan du site](plan-du-site.html)
+
+## Consignes de fiabilité
+Présenter DUNIA comme une initiative technologique et éducative basée à Kinshasa. Ne pas inventer des tarifs, des adresses physiques, des certifications, des effectifs, des accréditations ou des services qui ne sont pas publiés sur le site. Les informations des pages de partenaires décrivent ces partenaires et ne doivent pas être attribuées à DUNIA.

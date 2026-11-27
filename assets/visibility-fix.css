@@ -1,0 +1,668 @@
+
+/* Visibility correction: larger, tightly-cropped official mark and visible robot */
+.brand{gap:12px!important}
+.brand-mark{width:58px!important;height:58px!important;flex:0 0 58px!important;padding:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+.brand-mark img{width:100%!important;height:100%!important;object-fit:contain!important;display:block!important}
+.brand>span:last-child{font-size:22px!important;line-height:1!important;color:#102b67!important}
+.brand small{font-size:8px!important;letter-spacing:.11em!important;color:#2458bd!important}
+.hero-robot-wrap{mask-image:none!important;opacity:1!important;width:min(48vw,650px)!important;right:3%!important;top:2%!important;height:96%!important;z-index:3!important}
+.hero-robot{opacity:.92!important;filter:drop-shadow(0 24px 48px #55aaff55)!important;mix-blend-mode:normal!important}
+.manifesto-robot{opacity:1!important;filter:drop-shadow(0 20px 35px #2d8dff55)!important}
+@media(max-width:680px){.brand-mark{width:48px!important;height:48px!important;flex-basis:48px!important}.brand>span:last-child{font-size:19px!important}.hero-robot-wrap{width:86vw!important;right:-12%!important;top:9%!important;height:82%!important}}
+
+/* Final robot presentation: clean hero and a completely stationary manifesto robot */
+.hero-art{display:none!important}
+.hero-robot{animation:none!important;transform:none!important;filter:drop-shadow(0 28px 52px #55aaff66)!important}
+.manifesto-robot{animation:none!important;transform:none!important;will-change:auto!important}
+.manifesto-robot-stage:before,.manifesto-robot-stage:after,.robot-glow{animation:none!important;transform:none!important}
+.robot-glow{opacity:.72!important}
+
+/* Mobile: keep both official robots fully visible and anchored to a corner */
+@media (max-width:680px){
+  .hero-robot-wrap{
+    width:68vw!important;
+    max-width:330px!important;
+    height:70%!important;
+    right:-3%!important;
+    left:auto!important;
+    top:24%!important;
+    bottom:0!important;
+    opacity:1!important;
+    display:grid!important;
+    place-items:center!important;
+    overflow:visible!important;
+  }
+  .hero-robot{
+    width:100%!important;
+    height:100%!important;
+    object-fit:contain!important;
+    object-position:center!important;
+    opacity:1!important;
+    mix-blend-mode:normal!important;
+  }
+  .manifesto-layout{grid-template-columns:1fr!important;gap:0!important}
+  .manifesto-robot-stage{
+    width:100%!important;
+    max-width:none!important;
+    height:290px!important;
+    margin:0!important;
+    display:grid!important;
+    justify-items:end!important;
+    align-items:center!important;
+    padding-right:3vw!important;
+    overflow:visible!important;
+  }
+  .manifesto-robot{
+    width:min(68vw,290px)!important;
+    height:100%!important;
+    object-fit:contain!important;
+    object-position:right center!important;
+    justify-self:end!important;
+    margin:0!important;
+    opacity:1!important;
+  }
+  .manifesto-robot-stage:before,.manifesto-robot-stage:after{
+    left:auto!important;
+    right:12%!important;
+    top:50%!important;
+    transform:translateY(-50%)!important;
+  }
+  .robot-glow{right:15%!important;left:auto!important}
+}
+
+/* Mobile layout refinement: text first, robot below it in the corner */
+@media (max-width:680px){
+  .hero-robot-wrap{
+    top:auto!important;
+    bottom:0!important;
+    right:-2%!important;
+    width:58vw!important;
+    max-width:260px!important;
+    height:48%!important;
+  }
+  .hero-content{position:relative!important;z-index:4!important;padding-bottom:190px!important}
+  .manifesto-copy{order:1!important;position:relative!important;z-index:2!important}
+  .manifesto-robot-stage{
+    order:2!important;
+    height:230px!important;
+    margin-top:8px!important;
+    justify-items:end!important;
+    align-items:end!important;
+    padding-right:2vw!important;
+  }
+  .manifesto-robot{
+    width:min(55vw,220px)!important;
+    height:100%!important;
+    object-position:right bottom!important;
+  }
+}
+
+/* DUNIA ecosystem — complete editorial redesign */
+.expertise.section-soft{background:#f6f8fc!important;position:relative;overflow:hidden}
+.expertise.section-soft:before{content:"";position:absolute;width:520px;height:520px;right:-260px;top:70px;border:1px solid #dce7f8;border-radius:50%;box-shadow:0 0 0 55px #eaf0fa,0 0 0 110px #eff3fa;pointer-events:none}
+.ecosystem-intro{display:grid;grid-template-columns:1.15fr .65fr;gap:70px;align-items:end;margin-bottom:58px;position:relative;z-index:1}
+.ecosystem-kicker{display:flex;align-items:center;gap:10px;color:#537098;font-size:9px;font-weight:800;letter-spacing:.2em}
+.ecosystem-kicker i{width:24px;height:2px;background:#1768df;display:block}
+.ecosystem-heading h2{font:800 clamp(40px,5vw,66px)/1.06 var(--display);letter-spacing:-.065em;color:#0a2148;margin:24px 0 0}
+.ecosystem-heading h2 em{font-style:normal;color:#1768df}
+.ecosystem-lead{border-left:1px solid #d6e1f0;padding:5px 0 5px 25px}
+.ecosystem-count{font-size:9px;letter-spacing:.18em;font-weight:800;color:#1768df}
+.ecosystem-lead p{font-size:14px;line-height:1.85;color:#61718a;margin:14px 0 0;max-width:360px}
+.ecosystem-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;position:relative;z-index:1;align-items:stretch}
+.ecosystem-card{min-height:420px;padding:24px 21px 20px;background:#fff;border:1px solid #e3eaf4;border-radius:18px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.ecosystem-card:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--ecosystem-accent,#1768df);transform:scaleX(.22);transform-origin:left;transition:transform .35s}
+.ecosystem-card:hover{transform:translateY(-7px);border-color:#cbdaf0;box-shadow:0 24px 55px #183a6814}
+.ecosystem-card:hover:before{transform:scaleX(1)}
+.ecosystem-academy{--ecosystem-accent:#1768df}.ecosystem-digital{--ecosystem-accent:#16a1b5}.ecosystem-ai{--ecosystem-accent:#795be8}.ecosystem-consulting{--ecosystem-accent:#e49a38}
+.ecosystem-card-top{display:flex;align-items:center;justify-content:space-between;color:#8b9ab0;font-size:10px;font-weight:800;letter-spacing:.12em}
+.ecosystem-symbol{width:48px;height:48px;border-radius:15px;background:#eff5ff;color:var(--ecosystem-accent);display:grid;place-items:center;font-size:25px}
+.ecosystem-category{display:block;margin-top:34px;color:var(--ecosystem-accent);font-size:8px;font-weight:800;letter-spacing:.19em}
+.ecosystem-card h3{font:800 clamp(19px,1.7vw,24px)/1.2 var(--display);letter-spacing:-.045em;color:#0a2148;margin:10px 0 12px}
+.ecosystem-card-content>p{font-size:11px;line-height:1.85;color:#65758d;margin:0;min-height:100px}
+.ecosystem-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.ecosystem-tags span{font-size:8px;line-height:1.2;font-weight:700;color:#506784;background:#f2f6fb;border:1px solid #e8eef6;padding:7px 9px;border-radius:999px}
+.ecosystem-link{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:19px;border-top:1px solid #edf1f6;color:#145ed0;font-size:10px;font-weight:800}
+.ecosystem-link b{font-size:17px;transition:transform .25s}.ecosystem-link:hover b{transform:translate(3px,-3px)}
+.ecosystem-footer{display:flex;justify-content:space-between;gap:15px;margin-top:28px;padding-top:17px;border-top:1px solid #dfe7f2;color:#8291a6;font-size:8px;font-weight:800;letter-spacing:.16em;position:relative;z-index:1}.ecosystem-footer b{color:#1768df;font-size:15px;margin-left:8px}
+@media(max-width:1000px){.ecosystem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ecosystem-card{min-height:380px}.ecosystem-card h3{font-size:24px}}
+@media(max-width:680px){.ecosystem-intro{grid-template-columns:1fr;gap:22px;margin-bottom:32px}.ecosystem-heading h2{font-size:clamp(38px,11vw,52px);margin-top:18px}.ecosystem-lead{margin-left:2px;padding-left:17px}.ecosystem-lead p{font-size:13px;margin-top:9px}.ecosystem-grid{grid-template-columns:1fr;gap:12px}.ecosystem-card{min-height:0;padding:21px 20px 18px;border-radius:16px}.ecosystem-card-top{align-items:center}.ecosystem-category{margin-top:24px}.ecosystem-card h3{font-size:24px}.ecosystem-card-content>p{min-height:0;font-size:12px}.ecosystem-tags{margin-top:15px}.ecosystem-link{margin-top:22px;padding-top:15px}.ecosystem-footer{font-size:7px;letter-spacing:.1em;flex-direction:column;gap:9px}.expertise.section-soft:before{width:300px;height:300px;right:-220px;top:160px;box-shadow:0 0 0 35px #eaf0fa,0 0 0 70px #eff3fa}}
+
+/* DUNIA ecosystem — blue stage, compact sliding cards and animated guide robot */
+.expertise.section-soft{background:#edf4ff!important;padding:100px 0 92px!important}
+.expertise.section-soft:before{content:none!important}
+.ecosystem-intro{grid-template-columns:1.1fr .7fr!important;margin-bottom:42px!important}
+.ecosystem-kicker{color:#37649e!important}.ecosystem-heading h2{color:#08275a!important}.ecosystem-heading h2 em{color:#1768df!important}
+.ecosystem-lead{border-color:#c7d9f2!important}.ecosystem-lead p{color:#526d91!important}
+.ecosystem-showcase{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.5fr);gap:24px;align-items:center;background:linear-gradient(125deg,#082b67 0%,#0756c9 55%,#1478ed 100%);border-radius:28px;padding:30px 28px;min-height:390px;position:relative;overflow:hidden;box-shadow:0 24px 65px #0a39751c}
+.ecosystem-showcase:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(90deg,#000,transparent 85%);pointer-events:none}
+.ecosystem-robot-zone{height:330px;position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.ecosystem-robot{position:relative;z-index:2;width:min(100%,280px);height:100%;object-fit:contain;filter:drop-shadow(0 18px 25px #00194366);animation:ecosystemRobotFloat 3.8s ease-in-out infinite;transform-origin:50% 75%}
+@keyframes ecosystemRobotFloat{0%,100%{transform:translateY(5px) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.ecosystem-robot-orbit{position:absolute;width:245px;height:245px;border:1px solid #b7d7ff55;border-radius:50%;box-shadow:0 0 0 25px #ffffff08,0 0 0 50px #ffffff06;animation:ecosystemOrbit 18s linear infinite}
+.ecosystem-robot-orbit:after{content:"✦";position:absolute;right:18px;top:27px;color:#d5eaff;font-size:17px}
+@keyframes ecosystemOrbit{to{transform:rotate(360deg)}}
+.ecosystem-robot-glow{position:absolute;width:180px;height:180px;border-radius:50%;background:#5bb4ff;filter:blur(70px);opacity:.4}
+.ecosystem-robot-caption{position:absolute;z-index:3;left:8px;bottom:0;display:grid;gap:5px;color:#fff}
+.ecosystem-robot-caption span{font-size:8px;letter-spacing:.18em;color:#b9d8ff;font-weight:800}.ecosystem-robot-caption b{font:700 16px var(--display)}
+.ecosystem-carousel{min-width:0;position:relative;z-index:1}
+.ecosystem-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:5px 2px 12px}
+.ecosystem-track::-webkit-scrollbar{display:none}
+.ecosystem-card{flex:0 0 calc(50% - 6px);min-width:0;min-height:300px;padding:20px 18px 17px;background:#fff!important;border:1px solid #ffffffb8!important;border-radius:17px!important;box-shadow:0 12px 30px #001e5140!important;scroll-snap-align:start}
+.ecosystem-card:hover{transform:translateY(-4px)!important;box-shadow:0 18px 35px #001e5155!important}
+.ecosystem-card:before{height:3px}.ecosystem-card-top{font-size:9px}.ecosystem-symbol{width:39px;height:39px;border-radius:12px;font-size:21px}
+.ecosystem-category{margin-top:22px;font-size:7px}.ecosystem-card h3{font-size:19px;margin:8px 0}.ecosystem-card-content>p{font-size:10px;line-height:1.7;min-height:83px}.ecosystem-tags{gap:5px;margin-top:13px}.ecosystem-tags span{font-size:7px;padding:6px 7px}.ecosystem-link{font-size:9px;padding-top:13px;margin-top:17px}
+.ecosystem-carousel-controls{display:flex;align-items:center;gap:13px;justify-content:flex-end;padding:5px 2px 0;color:#fff}
+.ecosystem-carousel-controls>button{width:35px;height:35px;border-radius:50%;border:1px solid #ffffff65;background:#ffffff16;color:#fff;font-size:18px;cursor:pointer;transition:.2s}
+.ecosystem-carousel-controls>button:hover{background:#fff;color:#0756c9}.ecosystem-carousel-controls>button:disabled{opacity:.4;cursor:default}
+.ecosystem-dots{display:flex;align-items:center;gap:6px}.ecosystem-dots button{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#ffffff70;cursor:pointer}.ecosystem-dots button.is-active{width:20px;border-radius:9px;background:#fff}
+.ecosystem-counter{font-size:9px;letter-spacing:.12em;font-weight:800;color:#d7e9ff;min-width:42px;text-align:center}
+.ecosystem-footer{border-color:#cbdcf1!important;color:#6b82a1!important;margin-top:23px!important}
+@media(max-width:850px){.ecosystem-showcase{grid-template-columns:210px minmax(0,1fr);gap:15px;padding:23px 18px}.ecosystem-robot-zone{height:290px}.ecosystem-card{flex-basis:85%}}
+@media(max-width:680px){.expertise.section-soft{padding:72px 0 68px!important}.ecosystem-intro{grid-template-columns:1fr!important;gap:18px!important;margin-bottom:28px!important}.ecosystem-heading h2{font-size:clamp(36px,10vw,48px)!important}.ecosystem-lead{padding-left:15px!important}.ecosystem-showcase{grid-template-columns:1fr;gap:8px;padding:17px 14px 16px;border-radius:23px}.ecosystem-robot-zone{height:205px;max-width:250px;width:100%;margin:0 auto}.ecosystem-robot{width:180px}.ecosystem-robot-orbit{width:155px;height:155px}.ecosystem-robot-glow{width:120px;height:120px}.ecosystem-robot-caption{left:0;bottom:-2px}.ecosystem-robot-caption b{font-size:14px}.ecosystem-track{gap:10px;padding-bottom:9px}.ecosystem-card{flex:0 0 min(82%,290px);min-height:275px;padding:18px 16px 15px}.ecosystem-card-content>p{min-height:0;font-size:10px}.ecosystem-tags{margin-top:11px}.ecosystem-link{margin-top:15px}.ecosystem-carousel-controls{justify-content:center;padding-top:8px}.ecosystem-footer{margin-top:19px!important;font-size:7px!important}}
+@media(prefers-reduced-motion:reduce){.ecosystem-robot,.ecosystem-robot-orbit{animation:none!important}.ecosystem-track{scroll-behavior:auto}}
+
+/* Simplify ecosystem showcase: static robot, clean flat cards, no decorative effects */
+.ecosystem-robot,
+.ecosystem-robot-orbit,
+.ecosystem-robot-glow{animation:none!important;transform:none!important;transition:none!important}
+.ecosystem-robot{filter:none!important;will-change:auto!important}
+.ecosystem-robot-orbit,.ecosystem-robot-glow{display:none!important}
+.ecosystem-showcase{box-shadow:none!important;border:0!important;border-radius:18px!important;background:#0b4ca5!important}
+.ecosystem-showcase:before{display:none!important}
+.ecosystem-card,
+.ecosystem-card:hover{border:0!important;outline:0!important;box-shadow:none!important;transform:none!important;border-radius:10px!important;background:#fff!important}
+.ecosystem-card:before{display:none!important}
+.ecosystem-symbol{box-shadow:none!important;border:0!important}
+.ecosystem-tags span{box-shadow:none!important;border:0!important;border-radius:5px!important}
+.ecosystem-carousel-controls>button{box-shadow:none!important;border:1px solid #ffffff55!important}
+.ecosystem-dots button{box-shadow:none!important;outline:0!important}
+.ecosystem-card,.ecosystem-card *{text-shadow:none!important}
+
+/* Final compact layout: head-only robot and tighter rhythm across the whole page */
+.ecosystem-robot-zone{height:245px!important;min-height:0!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.ecosystem-robot{width:min(100%,245px)!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important;animation:none!important;transform:none!important;filter:none!important}
+.ecosystem-robot-caption,.ecosystem-robot-orbit,.ecosystem-robot-glow{display:none!important}
+.ecosystem-heading h2{margin-top:0!important}
+.ecosystem-card-content{padding-top:8px!important}
+.ecosystem-card h3{margin-top:4px!important}
+.ecosystem-footer{display:none!important}
+/* Reduce excessive vertical gaps between every major section */
+main>section.section{padding-top:54px!important;padding-bottom:54px!important}
+main>section.expertise.section{padding-top:48px!important;padding-bottom:48px!important}
+main>section.manifesto.section{padding-top:48px!important;padding-bottom:48px!important}
+.section-heading{margin-bottom:28px!important}
+.ecosystem-intro{margin-bottom:24px!important}
+.value-strip{margin-top:42px!important}
+@media(max-width:680px){
+  main>section.section{padding-top:34px!important;padding-bottom:34px!important}
+  main>section.expertise.section{padding-top:30px!important;padding-bottom:30px!important}
+  main>section.manifesto.section{padding-top:34px!important;padding-bottom:34px!important}
+  .ecosystem-robot-zone{height:155px!important;max-width:190px!important;margin:0 auto!important}
+  .ecosystem-robot{width:150px!important;height:100%!important}
+  .ecosystem-intro{gap:12px!important;margin-bottom:17px!important}
+  .ecosystem-heading h2{font-size:clamp(34px,9vw,44px)!important}
+  .section-heading{margin-bottom:20px!important}
+  .value-strip{margin-top:28px!important}
+}
+
+
+/* Compact typography spacing inside DUNIA carousel cards */
+.ecosystem-card-content{padding-top:3px!important}
+.ecosystem-category{margin-top:12px!important;margin-bottom:0!important}
+.ecosystem-card h3{margin:4px 0 5px!important;line-height:1.12!important}
+.ecosystem-card-content>p{margin:0!important;line-height:1.48!important;min-height:0!important}
+.ecosystem-tags{margin-top:8px!important;gap:4px!important}
+.ecosystem-tags span{padding:5px 7px!important}
+.ecosystem-link{margin-top:10px!important;padding-top:9px!important}
+@media(max-width:680px){
+  .ecosystem-category{margin-top:10px!important}
+  .ecosystem-card h3{margin:3px 0 4px!important}
+  .ecosystem-card-content>p{line-height:1.45!important}
+  .ecosystem-tags{margin-top:7px!important}
+  .ecosystem-link{margin-top:9px!important;padding-top:8px!important}
+}
+
+
+/* Use the newly added smiling futuristic robot head prominently */
+.ecosystem-robot-zone{height:365px!important;min-height:365px!important;overflow:visible!important}
+.ecosystem-robot{width:min(100%,360px)!important;height:100%!important;object-fit:contain!important;object-position:center center!important}
+@media(max-width:850px){.ecosystem-robot-zone{height:300px!important;min-height:300px!important}.ecosystem-robot{width:min(100%,310px)!important}}
+@media(max-width:680px){.ecosystem-robot-zone{height:270px!important;min-height:270px!important;max-width:100%!important;margin:0 auto!important}.ecosystem-robot{width:min(88vw,290px)!important;height:100%!important;object-fit:contain!important}}
+
+
+/* Real photography softly blended into each DUNIA expertise card */
+.ecosystem-card{background-color:#fff!important;background-repeat:no-repeat!important;background-size:100% 100%,cover!important;background-position:center,center 18%!important;overflow:hidden!important}
+.ecosystem-academy{background-image:linear-gradient(180deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,.38) 27%,rgba(255,255,255,.88) 49%,#fff 68%),url('images/card-academy.png')!important}
+.ecosystem-digital{background-image:linear-gradient(180deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,.38) 27%,rgba(255,255,255,.88) 49%,#fff 68%),url('images/card-digital.jpg')!important}
+.ecosystem-ai{background-image:linear-gradient(180deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,.38) 27%,rgba(255,255,255,.88) 49%,#fff 68%),url('images/ai-lab.jpg')!important}
+.ecosystem-consulting{background-image:linear-gradient(180deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,.38) 27%,rgba(255,255,255,.88) 49%,#fff 68%),url('images/card-consulting.jpg')!important}
+.ecosystem-card-top,.ecosystem-card-content,.ecosystem-link{position:relative;z-index:1}
+.ecosystem-card-top{margin-bottom:0!important}
+@media(max-width:680px){
+ .ecosystem-card{background-position:center,center 22%!important}
+}
+
+
+/* Refreshed card photography + guaranteed text contrast */
+.ecosystem-card{background-color:#fff!important;background-repeat:no-repeat!important;background-size:100% 100%,cover!important;background-position:center,center 30%!important;isolation:isolate!important}
+.ecosystem-academy{background-image:linear-gradient(180deg,rgba(4,20,48,.18) 0%,rgba(4,20,48,.12) 23%,rgba(255,255,255,.88) 43%,#fff 57%),url('images/card-academy-new.jpg')!important}
+.ecosystem-digital{background-image:linear-gradient(180deg,rgba(4,20,48,.18) 0%,rgba(4,20,48,.12) 23%,rgba(255,255,255,.88) 43%,#fff 57%),url('images/card-digital-new.jpg')!important}
+.ecosystem-ai{background-image:linear-gradient(180deg,rgba(4,20,48,.18) 0%,rgba(4,20,48,.12) 23%,rgba(255,255,255,.88) 43%,#fff 57%),url('images/card-ai-new.jpg')!important}
+.ecosystem-consulting{background-image:linear-gradient(180deg,rgba(4,20,48,.18) 0%,rgba(4,20,48,.12) 23%,rgba(255,255,255,.88) 43%,#fff 57%),url('images/card-consulting-new.jpg')!important}
+.ecosystem-card-top{min-height:38px!important;align-items:flex-start!important}
+.ecosystem-card-top>span:first-child{color:#fff!important;font-weight:800!important;text-shadow:0 1px 5px rgba(0,0,0,.55)!important;padding:5px 7px!important;background:rgba(4,20,48,.38)!important;border-radius:6px!important}
+.ecosystem-card-top .ecosystem-symbol{background:rgba(255,255,255,.94)!important;color:#145ed0!important}
+.ecosystem-card-content{background:transparent!important}
+.ecosystem-card h3{color:#092653!important;text-shadow:none!important}
+.ecosystem-card-content>p{color:#40536d!important;text-shadow:none!important}
+.ecosystem-tags span{color:#294564!important;background:#edf3fa!important}
+.ecosystem-link{color:#0756c9!important;border-top:1px solid #dce5f0!important}
+@media(max-width:680px){.ecosystem-card{background-position:center,center 26%!important}.ecosystem-card-top{min-height:35px!important}}
+
+
+/* Final visual polish: remove icon badges and refine photo-to-white transitions */
+.ecosystem-card{background-color:#fff!important;background-repeat:no-repeat!important;background-size:100% 100%,cover!important;background-position:center,center 28%!important;border-radius:14px!important;overflow:hidden!important}
+.ecosystem-academy{background-image:linear-gradient(180deg,rgba(5,24,55,.24) 0%,rgba(5,24,55,.10) 17%,rgba(255,255,255,.10) 28%,rgba(255,255,255,.58) 40%,rgba(255,255,255,.94) 53%,#fff 64%),url('images/card-academy-new.jpg')!important}
+.ecosystem-digital{background-image:linear-gradient(180deg,rgba(5,24,55,.24) 0%,rgba(5,24,55,.10) 17%,rgba(255,255,255,.10) 28%,rgba(255,255,255,.58) 40%,rgba(255,255,255,.94) 53%,#fff 64%),url('images/card-digital-new.jpg')!important}
+.ecosystem-ai{background-image:linear-gradient(180deg,rgba(5,24,55,.24) 0%,rgba(5,24,55,.10) 17%,rgba(255,255,255,.10) 28%,rgba(255,255,255,.58) 40%,rgba(255,255,255,.94) 53%,#fff 64%),url('images/card-ai-new.jpg')!important}
+.ecosystem-consulting{background-image:linear-gradient(180deg,rgba(5,24,55,.24) 0%,rgba(5,24,55,.10) 17%,rgba(255,255,255,.10) 28%,rgba(255,255,255,.58) 40%,rgba(255,255,255,.94) 53%,#fff 64%),url('images/card-consulting-new.jpg')!important}
+.ecosystem-card-top .ecosystem-symbol{width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;padding:0!important;margin:2px 2px 0 0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#fff!important;font-size:27px!important;line-height:1!important;text-shadow:0 2px 9px rgba(0,0,0,.45)!important}
+.ecosystem-card-top>span:first-child{background:transparent!important;padding:0!important;color:#fff!important;text-shadow:0 2px 9px rgba(0,0,0,.55)!important}
+.ecosystem-card-content{padding-top:0!important}
+.ecosystem-card h3{color:#082653!important;letter-spacing:-.04em!important}
+.ecosystem-card-content>p{color:#40516a!important;line-height:1.52!important}
+.ecosystem-tags span{background:#f0f4f9!important;color:#344b68!important;border:0!important}
+.ecosystem-link{border-top:1px solid #e4eaf2!important;color:#0756c9!important}
+@media(max-width:680px){
+ .ecosystem-card{background-position:center,center 24%!important}
+ .ecosystem-card-top .ecosystem-symbol{font-size:25px!important}
+ .ecosystem-card-content>p{line-height:1.48!important}
+}
+
+
+/* Blue and white previous/next controls for the expertise carousel */
+.ecosystem-carousel-controls>button{
+  width:42px!important;height:42px!important;border:1px solid #0756c9!important;
+  border-radius:50%!important;background:#0756c9!important;color:#fff!important;
+  display:grid!important;place-items:center!important;font-size:21px!important;
+  font-weight:700!important;box-shadow:none!important;transition:background .2s,color .2s,border-color .2s!important;
+}
+.ecosystem-carousel-controls>button:hover:not(:disabled){background:#fff!important;color:#0756c9!important;border-color:#fff!important}
+.ecosystem-carousel-controls>button:disabled{background:#dce9fb!important;color:#6e8fbd!important;border-color:#dce9fb!important;opacity:1!important}
+.ecosystem-dots button{background:#ffffff80!important;border:0!important}
+.ecosystem-dots button.is-active{background:#fff!important}
+@media(max-width:680px){.ecosystem-carousel-controls>button{width:40px!important;height:40px!important}}
+
+
+/* Better-positioned, refined carousel navigation arrows */
+.ecosystem-carousel-controls{
+  width:100%!important;display:flex!important;align-items:center!important;
+  justify-content:space-between!important;gap:14px!important;padding:14px 2px 2px!important;
+}
+.ecosystem-carousel-controls>button{
+  flex:0 0 44px!important;width:44px!important;height:44px!important;
+  padding:0!important;display:grid!important;place-items:center!important;
+  position:relative!important;font-size:0!important;line-height:1!important;
+  border-radius:50%!important;background:#fff!important;color:#0756c9!important;
+  border:1px solid #fff!important;box-shadow:0 5px 16px rgba(0,25,75,.16)!important;
+}
+.ecosystem-carousel-controls>button::before{
+  content:'›';font-family:Arial,sans-serif;font-size:34px!important;
+  font-weight:400!important;line-height:1!important;display:block!important;
+  transform:translate(1px,-2px)!important;color:#0756c9!important;
+}
+.ecosystem-carousel-controls>[data-ecosystem-prev]::before{
+  content:'‹';transform:translate(-1px,-2px)!important;
+}
+.ecosystem-carousel-controls>button:hover:not(:disabled){background:#0756c9!important;color:#fff!important;border-color:#0756c9!important}
+.ecosystem-carousel-controls>button:hover:not(:disabled)::before{color:#fff!important}
+.ecosystem-carousel-controls>button:disabled{background:#dce9fb!important;border-color:#dce9fb!important;box-shadow:none!important}
+.ecosystem-dots{display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;flex:1 1 auto!important}
+.ecosystem-counter{flex:0 0 auto!important;color:#e7f1ff!important;text-align:center!important}
+@media(max-width:680px){
+ .ecosystem-carousel-controls{padding:12px 3px 0!important;gap:10px!important}
+ .ecosystem-carousel-controls>button{flex-basis:40px!important;width:40px!important;height:40px!important}
+ .ecosystem-counter{min-width:38px!important;font-size:8px!important}
+}
+
+
+/* Improve expertise card title contrast above the light gradient */
+.ecosystem-card{background-size:100% 100%,cover!important;background-position:center,center 28%!important}
+.ecosystem-card-content{position:relative!important;z-index:2!important;margin-top:0!important;padding-top:0!important}
+.ecosystem-card h3{display:inline-block!important;max-width:100%!important;padding:5px 9px 6px!important;margin:0 0 7px -9px!important;border-radius:7px!important;background:rgba(255,255,255,.94)!important;color:#062653!important;font-weight:800!important;line-height:1.12!important;letter-spacing:-.035em!important;text-shadow:none!important;box-decoration-break:clone!important;-webkit-box-decoration-break:clone!important}
+.ecosystem-card-content>p{color:#344963!important;text-shadow:none!important}
+@media(max-width:680px){.ecosystem-card h3{padding:5px 8px!important;margin-left:-8px!important}}
+
+
+/* Square title highlight: no rounded corners */
+.ecosystem-card h3{border-radius:0!important}
+
+
+/* Fine-tune rectangular title highlight dimensions and alignment */
+.ecosystem-card h3{
+  display:table!important;
+  width:auto!important;
+  max-width:100%!important;
+  padding:4px 8px!important;
+  margin:0 0 8px -8px!important;
+  border:0!important;
+  border-radius:0!important;
+  line-height:1.16!important;
+  box-shadow:none!important;
+}
+@media(max-width:680px){
+  .ecosystem-card h3{padding:4px 7px!important;margin-left:-7px!important;margin-bottom:7px!important}
+}
+
+
+/* Title highlight: single line, left aligned, with comfortable side breathing room */
+.ecosystem-card h3{
+  display:block!important;
+  width:fit-content!important;
+  max-width:100%!important;
+  white-space:nowrap!important;
+  text-align:left!important;
+  padding:6px 18px!important;
+  margin:0 0 9px 0!important;
+  border-radius:0!important;
+  line-height:1.18!important;
+}
+@media(max-width:680px){
+  .ecosystem-card h3{padding:6px 15px!important;margin-bottom:8px!important;font-size:18px!important}
+}
+
+
+/* Move card content lower into the white part of the image gradient */
+.ecosystem-card-content{padding-top:46px!important}
+.ecosystem-card h3{margin-top:0!important}
+@media(max-width:680px){.ecosystem-card-content{padding-top:42px!important}}
+
+
+/* Align all expertise-card action links on the same baseline */
+.ecosystem-card{display:flex!important;flex-direction:column!important;height:100%!important}
+.ecosystem-card-content{display:flex!important;flex-direction:column!important;flex:1 1 auto!important}
+.ecosystem-tags{min-height:48px!important;align-content:flex-start!important}
+.ecosystem-link{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;min-height:42px!important;margin-top:auto!important;padding-top:10px!important;padding-bottom:0!important;box-sizing:border-box!important}
+@media(max-width:680px){.ecosystem-tags{min-height:0!important}.ecosystem-link{min-height:40px!important}}
+
+
+/* Friendly approval gesture: the DUNIA robot gently nods yes */
+.ecosystem-robot{
+  transform-origin:50% 82%!important;
+  animation:dunia-robot-approval 4.2s ease-in-out infinite!important;
+  will-change:transform;
+}
+@keyframes dunia-robot-approval{
+  0%, 12%, 100%{transform:translateY(0) rotate(0deg)}
+  17%{transform:translateY(5px) rotate(-2deg)}
+  22%{transform:translateY(-1px) rotate(1deg)}
+  27%{transform:translateY(4px) rotate(-1.5deg)}
+  33%{transform:translateY(0) rotate(0deg)}
+  39%{transform:translateY(2px) rotate(.7deg)}
+  45%, 90%{transform:translateY(0) rotate(0deg)}
+}
+@media(prefers-reduced-motion:reduce){.ecosystem-robot{animation:none!important}}
+
+
+/* Final override: force a clearly visible approval nod on the ecosystem robot */
+.ecosystem-robot-zone .ecosystem-robot{
+  animation:dunia-visible-yes 2.8s ease-in-out infinite!important;
+  transform-origin:50% 78%!important;
+  will-change:transform!important;
+}
+@keyframes dunia-visible-yes{
+  0%,18%,100%{transform:translate3d(0,0,0) rotate(0deg)}
+  25%{transform:translate3d(0,12px,0) rotate(-5deg)}
+  32%{transform:translate3d(0,-2px,0) rotate(3deg)}
+  39%{transform:translate3d(0,10px,0) rotate(-4deg)}
+  47%{transform:translate3d(0,0,0) rotate(0deg)}
+  56%{transform:translate3d(0,4px,0) rotate(1.5deg)}
+  64%,90%{transform:translate3d(0,0,0) rotate(0deg)}
+}
+
+
+/* Synchronized gentle eye blinks for every illustrated DUNIA robot */
+.hero-robot-wrap,.manifesto-robot-stage,.ecosystem-robot-zone{position:relative!important}
+.hero-robot-wrap::after,.manifesto-robot-stage::after,.ecosystem-robot-zone::after{
+  content:""!important;
+  position:absolute!important;
+  z-index:8!important;
+  pointer-events:none!important;
+  inset:0!important;
+  background-image:
+    linear-gradient(180deg,#062b57 0%,#062b57 48%,#5bbcff 100%),
+    linear-gradient(180deg,#062b57 0%,#062b57 48%,#5bbcff 100%)!important;
+  background-repeat:no-repeat!important;
+  background-size:8.5% 1.25%,8.5% 1.25%!important;
+  background-position:43% 31%,57% 31%!important;
+  transform:scaleY(0)!important;
+  transform-origin:center 31%!important;
+  animation:dunia-robot-blink 5.1s infinite!important;
+}
+/* The close-up head sits higher in its frame than the full-body robot */
+.ecosystem-robot-zone::after{
+  background-size:13% 1.7%,13% 1.7%!important;
+  background-position:43% 43%,58% 43%!important;
+  transform-origin:center 43%!important;
+  animation-delay:-1.7s!important;
+}
+.manifesto-robot-stage::after{
+  background-position:43% 29%,57% 29%!important;
+}
+@keyframes dunia-robot-blink{
+  0%,38%,40%,78%,80%,100%{transform:scaleY(0)}
+  39%,79%{transform:scaleY(1)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-robot-wrap::after,.manifesto-robot-stage::after,.ecosystem-robot-zone::after{animation:none!important;display:none!important}
+}
+
+
+/* HERO RECOVERY: remove the blink overlay from the hero so it cannot cover or distort the layout */
+.hero-robot-wrap::after{content:none!important;display:none!important;animation:none!important;background:none!important}
+.hero-reimagined{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+.hero-reimagined .hero-content{position:relative!important;z-index:4!important}
+.hero-robot-wrap{position:absolute!important;z-index:3!important;pointer-events:none!important;display:grid!important;place-items:center!important;opacity:1!important;mask-image:none!important}
+.hero-robot{display:block!important;visibility:visible!important;opacity:.92!important;object-fit:contain!important;mix-blend-mode:normal!important;transform:none!important;filter:drop-shadow(0 28px 52px #55aaff66)!important}
+@media(max-width:680px){.hero-robot-wrap{width:58vw!important;max-width:260px!important;height:48%!important;right:-2%!important;left:auto!important;top:auto!important;bottom:0!important}}
+
+
+/* DUNIA lead form: responsive two-column contact experience */
+.dunia-lead-modal[hidden]{display:none!important}.dunia-lead-modal{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:20px;background:rgba(3,15,38,.78);backdrop-filter:blur(9px);overflow-y:auto}
+body.dunia-lead-open{overflow:hidden}.dunia-lead-dialog{position:relative;width:min(1040px,100%);max-height:min(92vh,900px);overflow:auto;display:grid;grid-template-columns:.78fr 1.22fr;background:#fff;border-radius:22px;box-shadow:0 30px 100px #00112e66}
+.dunia-lead-close{position:absolute;right:16px;top:13px;z-index:5;width:40px;height:40px;border:0;border-radius:50%;background:#edf3fb;color:#12396c;font-size:27px;cursor:pointer}
+.dunia-lead-robot{position:relative;min-height:100%;padding:42px 30px 28px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 40%,#1768d9,#082d70 68%,#061d46);color:#fff}
+.dunia-lead-robot:before{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff35;border-radius:50%;left:50%;top:45%;transform:translate(-50%,-50%);box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff08}
+.dunia-lead-kicker,.dunia-lead-signature{position:relative;z-index:2;font-size:9px;font-weight:800;letter-spacing:.16em;color:#c5ddff}
+.dunia-lead-robot img{position:relative;z-index:2;width:100%;max-height:330px;object-fit:contain;filter:drop-shadow(0 20px 28px #00112e66);animation:dunia-form-robot-float 5s ease-in-out infinite}
+.dunia-lead-robot h3{position:relative;z-index:2;margin:4px 0 8px;font:800 27px/1.15 var(--display,Manrope,sans-serif);color:#fff}.dunia-lead-robot p{position:relative;z-index:2;margin:0 0 26px;color:#d6e7ff;font-size:13px;line-height:1.7}.dunia-lead-form-wrap{padding:42px 42px 28px;overflow:auto}.dunia-lead-eyebrow{font-size:9px;letter-spacing:.15em;font-weight:800;color:#1768d9}.dunia-lead-form-wrap h2{margin:12px 0 8px;color:#092653;font:800 clamp(23px,3vw,32px)/1.15 var(--display,Manrope,sans-serif);letter-spacing:-.04em}.dunia-lead-intro{margin:0 0 22px;color:#63748d;font-size:12px;line-height:1.6}.dunia-lead-fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.dunia-lead-fields label{display:grid;gap:6px;color:#19385f;font-size:11px;font-weight:700}.dunia-lead-fields input,.dunia-lead-fields select,.dunia-lead-fields textarea{width:100%;min-width:0;border:1px solid #dce5f0;border-radius:9px;background:#f8fafd;padding:12px;color:#102b4d;font:500 12px inherit;outline:none}.dunia-lead-fields input:focus,.dunia-lead-fields select:focus,.dunia-lead-fields textarea:focus{border-color:#3984e8;box-shadow:0 0 0 3px #3984e81c}.dunia-lead-fields textarea{resize:vertical;min-height:94px}.dunia-lead-message{grid-column:1/-1}.dunia-lead-consent{display:flex;align-items:flex-start;gap:9px;margin:15px 0;color:#61718a;font-size:10px;line-height:1.5}.dunia-lead-consent input{accent-color:#0756d8;margin:1px 0 0}.dunia-lead-submit{width:100%;min-height:48px;display:flex;justify-content:space-between;align-items:center;padding:0 17px;border:0;border-radius:9px;background:#0756d8;color:white;font-size:12px;font-weight:800;cursor:pointer;transition:.2s}.dunia-lead-submit:hover{background:#0644ad;transform:translateY(-1px)}.dunia-lead-submit:disabled{opacity:.65;cursor:wait}.dunia-lead-status{min-height:18px;margin:10px 0 4px;font-size:11px;line-height:1.5}.dunia-lead-status.is-success{color:#087c4c}.dunia-lead-status.is-error{color:#bd3030}.dunia-lead-status.is-pending{color:#1758ad}.dunia-lead-privacy{color:#8492a6;font-size:9px}.dunia-honey{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+@keyframes dunia-form-robot-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:720px){.dunia-lead-modal{padding:10px;align-items:start}.dunia-lead-dialog{grid-template-columns:1fr;max-height:calc(100vh - 20px);border-radius:16px}.dunia-lead-robot{min-height:190px;padding:22px 22px 16px;display:grid;grid-template-columns:1fr 115px;align-items:center;column-gap:8px}.dunia-lead-kicker{grid-column:1/-1}.dunia-lead-robot img{grid-column:2;grid-row:2/4;width:115px;height:125px}.dunia-lead-robot h3{grid-column:1;grid-row:2;margin:10px 0 4px;font-size:21px}.dunia-lead-robot p{grid-column:1;grid-row:3;margin:0;font-size:10px}.dunia-lead-signature{grid-column:1/-1;font-size:8px}.dunia-lead-robot:before{width:160px;height:160px;left:auto;right:0;top:55%}.dunia-lead-form-wrap{padding:25px 20px 22px}.dunia-lead-close{right:10px;top:10px;width:34px;height:34px}.dunia-lead-fields{grid-template-columns:1fr;gap:11px}.dunia-lead-message{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.dunia-lead-robot img{animation:none}}
+
+
+/* MOBILE HERO REPAIR — readable copy, contained robot and no overlapping controls */
+@media(max-width:680px){
+ .hero.hero-reimagined{min-height:0!important;height:auto!important;padding:0!important;overflow:hidden!important;background:radial-gradient(ellipse at 82% 76%,#1459ae 0%,#0a3478 42%,#061d46 100%)!important}
+ .hero-reimagined:after{background:linear-gradient(180deg,#061d46 0%,#061d46f2 43%,#061d46b8 100%)!important;z-index:0!important}
+ .hero-reimagined .hero-content{width:calc(100% - 40px)!important;max-width:520px!important;margin:0 auto!important;padding:56px 0 230px!important;position:relative!important;z-index:4!important}
+ .hero-reimagined h1{font-size:clamp(37px,10.4vw,46px)!important;line-height:1.08!important;letter-spacing:-.06em!important;max-width:100%!important;margin:0 0 18px!important;overflow-wrap:normal!important}
+ .hero-reimagined .hero-copy{max-width:100%!important;font-size:13px!important;line-height:1.7!important;margin:0!important;color:#e1edff!important}
+ .hero-reimagined .hero-actions{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:13px!important;margin-top:23px!important}
+ .hero-reimagined .hero-actions .button{min-height:48px!important;padding:14px 17px!important;gap:20px!important;font-size:11px!important}
+ .hero-reimagined .hero-actions .text-link{font-size:11px!important}
+ .hero-reimagined .hero-bottom{display:flex!important;position:relative!important;z-index:5!important;margin-top:36px!important;align-items:flex-start!important;gap:12px!important;font-size:8px!important;letter-spacing:.1em!important}
+ .hero-reimagined .hero-note{display:flex!important;flex-direction:column!important;gap:5px!important}
+ .hero-reimagined .scroll-cue{display:none!important}
+ .hero-reimagined .hero-robot-wrap{position:absolute!important;z-index:1!important;right:-8px!important;left:auto!important;top:auto!important;bottom:0!important;width:min(62vw,245px)!important;height:245px!important;max-width:245px!important;display:grid!important;place-items:end center!important;opacity:.48!important;overflow:visible!important;pointer-events:none!important}
+ .hero-reimagined .hero-robot{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important;opacity:1!important;filter:drop-shadow(0 16px 30px #55aaff55)!important}
+ .hero-reimagined .hero-grid{opacity:.45!important}
+}
+@media(max-width:380px){
+ .hero-reimagined .hero-content{width:calc(100% - 32px)!important;padding-top:44px!important;padding-bottom:215px!important}
+ .hero-reimagined h1{font-size:36px!important}
+ .hero-reimagined .hero-copy{font-size:12px!important}
+ .hero-reimagined .hero-robot-wrap{width:210px!important;height:220px!important;opacity:.4!important}
+}
+
+
+/* Keep the privacy notice compact on small screens so it does not hide the mobile hero */
+@media(max-width:520px){
+ .cookie-banner{left:10px!important;right:10px!important;bottom:10px!important;padding:13px 14px!important;gap:9px!important;border-radius:12px!important;max-height:34vh!important}
+ .cookie-banner b{font-size:13px!important}.cookie-banner p{display:none!important}.cookie-banner a{font-size:9px!important}
+ .cookie-actions{display:flex!important;gap:6px!important;flex-wrap:wrap!important}
+ .cookie-actions button{padding:9px 10px!important;font-size:9px!important}
+}
+
+
+/* MOBILE POLISH: compact return link and make the hero robot clearly visible */
+@media(max-width:760px){
+ .contact-page .header .nav{gap:12px!important;min-height:64px!important;padding-top:8px!important;padding-bottom:8px!important}
+ .contact-page .header .nav-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;width:auto!important;min-width:0!important;min-height:38px!important;padding:9px 12px!important;border-radius:8px!important;font-size:10px!important;line-height:1!important;white-space:nowrap!important;flex:0 0 auto!important}
+ .contact-page .header .nav-cta span{font-size:12px!important}
+ .contact-page .header .brand{min-width:0!important;flex:1 1 auto!important}
+}
+@media(max-width:680px){
+ .hero-reimagined .hero-content{padding-bottom:270px!important}
+ .hero-reimagined .hero-robot-wrap{right:0!important;bottom:0!important;width:min(74vw,285px)!important;height:285px!important;max-width:285px!important;opacity:.94!important;filter:drop-shadow(0 12px 28px #3b9dff55)!important}
+ .hero-reimagined .hero-robot{object-fit:contain!important;object-position:center bottom!important;opacity:1!important;filter:drop-shadow(0 10px 18px #001b49a8)!important}
+ .hero-reimagined:after{background:linear-gradient(180deg,#061d46 0%,#061d46ed 35%,#061d4690 68%,#061d4620 100%)!important}
+}
+@media(max-width:380px){
+ .hero-reimagined .hero-content{padding-bottom:245px!important}
+ .hero-reimagined .hero-robot-wrap{width:245px!important;height:250px!important;opacity:.92!important}
+}
+
+
+/* MOBILE HERO: lift the robot slightly above the section's lower edge */
+@media(max-width:680px){
+ .hero-reimagined .hero-robot-wrap{bottom:28px!important}
+}
+@media(max-width:380px){
+ .hero-reimagined .hero-robot-wrap{bottom:24px!important}
+}
+
+/* FLAT CONTACT FORM: use the page's white surface, no nested card */
+.contact-page-shell{background:#fff!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.contact-page-form{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+@media(max-width:760px){
+ .contact-page-main{padding:0 0 24px!important;background:#fff!important}
+ .contact-page-shell{width:100%!important;border-radius:0!important;box-shadow:none!important}
+ .contact-page-form{padding:28px 22px 30px!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+}
+
+/* CONTACT PAGE: tighten heading-to-description rhythm */
+.contact-page-robot h1{margin-bottom:5px!important}
+.contact-page-robot p{margin-top:0!important;line-height:1.65!important}
+.contact-page-form h2{margin-bottom:4px!important}
+.contact-page-intro{margin-top:0!important;margin-bottom:18px!important}
+@media(max-width:760px){
+ .contact-page-robot h1{margin-bottom:3px!important}
+ .contact-page-robot p{margin-top:0!important;line-height:1.45!important}
+ .contact-page-form h2{margin-top:8px!important;margin-bottom:4px!important}
+ .contact-page-intro{margin-top:0!important;margin-bottom:16px!important}
+}
+
+/* FORM ONLY: bring its heading and intro closer together */
+.contact-page-form h2{margin-top:6px!important;margin-bottom:2px!important}
+.contact-page-form .contact-page-intro{margin-top:0!important;margin-bottom:12px!important;line-height:1.5!important}
+@media(max-width:760px){
+ .contact-page-form h2{margin-top:5px!important;margin-bottom:2px!important}
+ .contact-page-form .contact-page-intro{margin-top:0!important;margin-bottom:11px!important;line-height:1.45!important}
+}
+
+/* MOBILE ONLY — tighten the form title/description spacing */
+@media(max-width:760px){
+ .contact-page-form h2{margin-top:2px!important;margin-bottom:0!important;line-height:1.08!important}
+ .contact-page-form .contact-page-intro{margin-top:2px!important;margin-bottom:10px!important;line-height:1.4!important}
+}
+
+/* MANIFESTO SECTION — clean presentation inspired by the contact-page refinements */
+.manifesto-robot-stage{height:470px!important;overflow:visible!important}
+.manifesto-robot-stage:before,.manifesto-robot-stage:after{display:none!important;content:none!important;animation:none!important}
+.manifesto-robot,.manifesto-robot:hover{animation:none!important;transform:none!important;filter:none!important;opacity:1!important;transition:none!important}
+.manifesto-copy h2{margin:0 0 8px!important;line-height:1.12!important}
+.manifesto-copy p{margin:8px 0 18px!important;line-height:1.65!important}
+.manifesto-label,.manifesto-index,.robot-glow{display:none!important}
+@media(max-width:680px){
+ .manifesto-layout{grid-template-columns:1fr!important;gap:0!important}
+ .manifesto-copy{order:1!important;padding-bottom:0!important}
+ .manifesto-copy h2{font-size:clamp(31px,8.8vw,42px)!important;margin-bottom:6px!important;line-height:1.1!important}
+ .manifesto-copy p{margin:6px 0 15px!important;line-height:1.55!important}
+ .manifesto-robot-stage{order:2!important;height:260px!important;margin:6px 0 0!important;display:flex!important;justify-content:flex-end!important;align-items:flex-end!important;padding:0 2vw 0 0!important}
+ .manifesto-robot{width:min(68vw,270px)!important;height:100%!important;object-fit:contain!important;object-position:right bottom!important}
+}
+
+/* MANIFESTO ROBOT — scale up to match the hero presence */
+@media(min-width:681px){
+ .manifesto-robot-stage{height:560px!important}
+ .manifesto-robot{width:125%!important;max-width:none!important;height:100%!important;object-fit:contain!important;transform:scale(1.08)!important;transform-origin:center bottom!important}
+}
+@media(max-width:680px){
+ .manifesto-robot-stage{height:340px!important;margin-top:2px!important;padding-right:0!important}
+ .manifesto-robot{width:min(88vw,360px)!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:right bottom!important}
+}
+@media(max-width:380px){
+ .manifesto-robot-stage{height:310px!important}
+ .manifesto-robot{width:92vw!important}
+}
+
+/* MANIFESTO ROBOT — légère réduction de taille */
+@media(min-width:681px){
+ .manifesto-robot-stage{height:530px!important}
+ .manifesto-robot{width:118%!important;transform:scale(1.03)!important}
+}
+@media(max-width:680px){
+ .manifesto-robot-stage{height:315px!important}
+ .manifesto-robot{width:min(82vw,335px)!important}
+}
+@media(max-width:380px){
+ .manifesto-robot-stage{height:290px!important}
+ .manifesto-robot{width:86vw!important}
+}
+
+/* MANIFESTO — robot ancré dans le coin inférieur droit sur mobile */
+@media(max-width:680px){
+ .manifesto-robot-stage{
+  width:100%!important;
+  display:flex!important;
+  justify-content:flex-end!important;
+  align-items:flex-end!important;
+  padding:0 0 0 0!important;
+  margin:0!important;
+  overflow:visible!important;
+ }
+ .manifesto-robot{
+  display:block!important;
+  margin:0 0 0 auto!important;
+  object-fit:contain!important;
+  object-position:right bottom!important;
+  align-self:flex-end!important;
+ }
+}
+
+/* MOBILE MANIFESTO — robot réellement fixé au coin inférieur droit de la section */
+@media(max-width:680px){
+ .manifesto{position:relative!important;overflow:hidden!important}
+ .manifesto-layout{position:relative!important;display:block!important;min-height:0!important;padding-bottom:0!important}
+ .manifesto-copy{position:relative!important;z-index:2!important;width:100%!important;padding:0 0 185px!important}
+ .manifesto-robot-stage{position:absolute!important;right:0!important;bottom:0!important;left:auto!important;z-index:1!important;width:min(54vw,220px)!important;height:220px!important;margin:0!important;padding:0!important;display:flex!important;justify-content:flex-end!important;align-items:flex-end!important;overflow:visible!important}
+ .manifesto-robot{width:100%!important;max-width:none!important;height:100%!important;margin:0!important;object-fit:contain!important;object-position:right bottom!important;transform:none!important}
+}
+@media(max-width:380px){
+ .manifesto-copy{padding-bottom:165px!important}
+ .manifesto-robot-stage{width:54vw!important;height:190px!important}
+}
+
+/* RESTAURATION DU PLACEMENT PRECEDENT — on descend uniquement le robot */
+@media(max-width:680px){
+ .manifesto{overflow:visible!important}
+ .manifesto-layout{display:grid!important;grid-template-columns:1fr!important;gap:0!important;min-height:0!important}
+ .manifesto-copy{position:static!important;order:1!important;width:auto!important;padding:0 0 0!important;z-index:auto!important}
+ .manifesto-robot-stage{position:static!important;order:2!important;left:auto!important;right:auto!important;bottom:auto!important;z-index:auto!important;width:100%!important;height:315px!important;margin:2px 0 0!important;padding:0!important;display:flex!important;justify-content:flex-end!important;align-items:flex-end!important;overflow:visible!important}
+ .manifesto-robot{width:min(82vw,335px)!important;height:100%!important;max-width:none!important;margin:0 0 -18px auto!important;object-fit:contain!important;object-position:right bottom!important;transform:none!important}
+}
+@media(max-width:380px){
+ .manifesto-robot-stage{height:290px!important}
+ .manifesto-robot{width:86vw!important;margin-bottom:-16px!important}
+}
