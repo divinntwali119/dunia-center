@@ -998,3 +998,22 @@ body.poster-modal-open{overflow:hidden}
  #formations-a-venir .training-carousel-prev{left:5px!important}
  #formations-a-venir .training-carousel-next{right:5px!important}
 }
+
+/* Mobile : léger retrait autour de chaque carte du carrousel */
+@media(max-width:600px){
+ #formations-a-venir .training-carousel-track{padding-left:7px!important;padding-right:7px!important;gap:10px!important}
+ #formations-a-venir .training-carousel-track .training-card{flex:0 0 calc(100% - 14px)!important;width:calc(100% - 14px)!important;margin:0 7px!important;border:1px solid #dce7f5!important;border-radius:12px!important}
+}
+
+/* Centrage des cartes dans le carrousel mobile */
+@media(max-width:600px){
+ #formations-a-venir .training-carousel-track{justify-content:center!important;scroll-padding-inline:7px!important}
+ #formations-a-venir .training-carousel-track .training-card{margin-left:7px!important;margin-right:7px!important}
+}
+
+/* Carrousel formations : aperçu de la carte suivante comme indice de défilement */
+#formations-a-venir .training-carousel-arrow{display:none!important}
+@media(max-width:600px){
+ #formations-a-venir .training-carousel-track{justify-content:flex-start!important;gap:10px!important;padding:3px 7px 14px!important;scroll-padding-left:7px!important}
+ #formations-a-venir .training-carousel-track .training-card{flex:0 0 86%!important;width:86%!important;max-width:86%!important;margin:0!important}
+}
